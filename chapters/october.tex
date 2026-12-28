@@ -191,6 +191,212 @@ and the sigma-algebra
 
 \end{enumerate}
 
+\subsection[2026-2027 second day]{\hyperref[sec:sol_kr_01_2026_2027_second_day]{2026-2027 second day}}
+\label{sec:kr_01_2026_2027_second_day} % \label{ссылка сюда}
+
+\begin{enumerate}
+    \item 
+A robot moves between four stations numbered $1,2,3,4$.
+Every minute, independently of the past, it either moves
+two stations forward with probability $2/3$, or one station
+backward with probability $1/3$.
+
+The robot cannot move beyond stations $1$ and $4$.
+If a move would take it beyond either boundary, it stops
+at that boundary.
+
+Let $X_n$ be the robot's position at minute $n$,
+with $X_0=1$. Thus,
+\[
+X_{n+1}=
+\begin{cases}
+\min\{X_n+2,4\}, & \text{with probability }2/3,\\
+\max\{X_n-1,1\}, & \text{with probability }1/3.
+\end{cases}
+\]
+
+\begin{enumerate}
+    \item[(a)] [2] Draw the transition diagram
+    of the Markov chain and write down its
+    transition matrix.
+
+    \item[(b)] [2] Find
+    $\mathbb{P}(X_3=4\mid X_0=1)$.
+
+    \item[(c)] [3] Let $\mu$ be the number of minutes
+    required to reach station $4$ for the first time.
+    Using first-step analysis, find $\mathbb{E}(\mu)$,
+    starting from state $1$.
+
+    \item[(d)] [3] Find $\operatorname{Var}(\mu)$.
+\end{enumerate}
+
+\item
+The number of purchases $N$ made during a shift follows
+a Poisson distribution with parameter $\lambda=2$.
+
+Each purchase independently earns $1$ point with probability $2/3$ and $2$ points with probability $1/3$.
+
+Let $Y_1,Y_2,\ldots$ be independent and identically
+distributed random variables representing the points
+earned from individual purchases. Assume that they
+are independent of $N$.
+
+Define the total number of points earned during
+the shift by
+\(
+S=\sum_{i=1}^{N}Y_i,
+\)
+with the convention that $S=0$ when $N=0$.
+
+\begin{enumerate}
+    \item[(a)] [2]
+    Find $\mathbb{E}[S]$ and $\operatorname{Var}(S)$.
+
+    \item[(b)] [5]
+    Find the moment-generating function
+    $M_S(t)=\mathbb{E}[e^{tS}]$,
+    using conditional expectation given $N$.
+
+    \item[(c)] [3]
+    Find $\mathbb{P}(N=1\mid S=2)$.
+\end{enumerate}
+
+\item
+Boris is trapped in a magical hotel with
+infinitely many floors numbered
+$0,1,2,\ldots$.
+
+Every minute, Boris moves according to
+the following rules:
+
+\begin{itemize}
+
+    \item From the lobby (floor $0$),
+    Boris takes an elevator to floor $1$
+    with probability $1-p$, or an express
+    elevator directly to floor $3$ with
+    probability $p$.
+
+    \item From any odd-numbered floor
+    $k\geqslant 1$, Boris either climbs one
+    floor up with probability $\frac{2}{3}$
+    or returns directly to floor $1$ with
+    probability $\frac{1}{3}$.
+
+    \item From any even-numbered floor
+    $k\geqslant 2$, Boris either climbs one
+    floor up with probability $\frac{3}{4}$
+    or returns directly to floor $1$ with
+    probability $\frac{1}{4}$.
+
+\end{itemize}
+
+All choices are independent, and $0<p<1$.
+Let $X_n$ denote Boris's floor after
+$n$ minutes, with $X_0=0$.
+
+\begin{enumerate}
+
+    \item[(a)] [2]
+    Draw the transition diagram of the
+    Markov chain.
+    Identify its communicating classes
+    and determine their periods.
+
+    \item[(b)] [5]
+    Assuming that a stationary distribution
+    exists, find the stationary distribution.
+
+    \item[(c)] [2]
+    In the long run, what proportion of
+    time does Boris spend on floors whose
+    numbers are divisible by $3$?
+
+    \item[(d)] [1] 
+    Find a
+    the cumulative density function of the
+    highest floor visited by Boris during
+    the first $100$ minutes.
+
+\end{enumerate}
+
+
+\item 
+Events occur according to a Poisson process with rate \(\lambda = 1\) event per minute. Consider the first three events after time \(t=0\), and let their arrival times be denoted by
+\(
+T_1 < T_2 < T_3.
+\)
+
+\begin{enumerate}
+    \item[(a)] [2] Find the distribution and the expected value of \(T_1\) (the waiting time until the first event).
+    \item[(b)] [2] Find the probability that \(T_1 > 1\).
+    \item[(c)] [3] Find the probability that all three events occur within the first \(2\) minutes.
+    \item[(d)] [3] Find the conditional probability \(\P(T_1 > 1 \mid T_3 \leqslant 2)\).
+\end{enumerate}
+
+\item 
+Let $X_1, X_2, \ldots$ be independent random variables such that
+\(
+X_n \sim \operatorname{Exp}(1)
+\)
+
+Define
+\(
+Z_n = n^{1/4}
+\mathbf{I}_{\left\{X_n > \ln\big((n+1)\ln(n+2)\big)\right\}},
+\)
+where $\mathbf{I}_A$ denotes the indicator of the event $A$.
+
+\begin{enumerate}
+    \item[(a)] [2] Find the probability limit
+    \(
+    \operatorname{plim}_{n\to\infty} Z_n.
+    \)
+
+    \item[(b)] [4] Does $Z_n$ converge almost surely?
+    Justify your answer.
+
+    \item[(c)] [4] For which natural values of $k \geqslant 1$
+    does $Z_n$ converge in $L^k$?
+\end{enumerate}
+
+\item
+Four students (A, B, C, and D) independently take a pass-or-fail
+assessment. Each student passes with probability $1/2$ and fails
+with probability $1/2$.
+
+Consider the following events:
+\begin{itemize}
+    \item $X$: Students A and B have the same result.
+    \item $Y$: Student C passed.
+    \item $Z$: At least two of the four students passed.
+\end{itemize}
+
+\begin{enumerate}
+
+    \item[(a)] [2]
+    Construct the sigma-algebras $\sigma(X)$ and $\sigma(Y)$,
+    listing all their elements. 
+
+    \item[(b)] [3]
+    Construct the sigma-algebra $\sigma(X,Y)$. List all of its elements. Check that your sigma-algebra satisfies the definition.
+How many elements does $\sigma(X,Y)$ contain?
+
+    \item[(c)] [2]
+   Find $\P(Y \mid X^c \cap Z)$
+  
+    \item[(d)] [3]  Calculate the conditional expectation
+    \(
+    \mathbb{E}(X\mid\mathcal{F})
+    \). Express your answer on each event
+    of $\mathcal{F}$.
+    
+\end{enumerate}
+   
+\end{enumerate}
+
+
 \subsection[2025-2026]{\hyperref[sec:sol_kr_01_2025_2026]{2025-2026}}
 \label{sec:kr_01_2025_2026} % \label{ссылка сюда}
 
